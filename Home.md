@@ -1,0 +1,1 @@
+Welcome to the bad-golf-community-edition wiki!
