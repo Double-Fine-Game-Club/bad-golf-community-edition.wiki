@@ -4,7 +4,7 @@ This page is for gathering notes and resources about possible tech that we could
 # Engine
 * Unity
 
-# Networking
+# Networking (Bob's job)
 * [Photon](https://www.assetstore.unity3d.com/#/content/1786)
 * [MasterServer](https://docs.unity3d.com/Documentation/Components/net-MasterServer.html)
 
