@@ -1,4 +1,6 @@
-This page is for gathering notes and resources about possible tech that we could use. Feel free to add stuff, but avoid removing things (we'll make decisions and discuss pros and cons in the forum thread/IRC channel)
+This page is for gathering notes and resources about possible tech that we could use. Feel free to add stuff, but avoid removing things (we'll make decisions and discuss pros and cons in the forum thread/IRC channel).
+
+If anything from the Unity Asset Store is being suggested, please keep an eye out for any Asset Provider specified licencing terms and be aware of the terms of the Asset Store.
 
 
 # Engine
