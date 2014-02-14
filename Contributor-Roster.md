@@ -1,0 +1,23 @@
+Though we'll mostly be using the [GitHub contributors list](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/graphs/contributors) and issue comments for the game's credits, I'd still like to get a list of people who're interested in contributing and cobble together forum/IRC/github identities to make make communication a little easier.
+
+If anybody is keen on working on a particular aspect, please look through the [issue list](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/issues) and comment on the relevant ticket. If there's not one, make one! :D
+
+jasondesante has also made an introductions thread in addition to our main thread over on the DF forums, so feel free to say hi there too!
+
+
+# People!
+* Cheeseness (also known as ValiantCheese)
+* aaronscientiae
+* bobsayshilol
+* ErikBehar (also known as invadererik)
+* Lassi Vapaakillio (also known as Lasd)
+* Goldenheaven
+* Takeon (also known as Wavingpeople)
+* TimBales (also known as BidiotBales and Bales)
+* Meepasaurus (also known as Meeps)
+* MatGingerich
+* jasondesante (also known as jason_d)
+* majugi
+* keozeo
+
+If you're not on here, feel free to add yourself!
