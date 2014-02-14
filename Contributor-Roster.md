@@ -15,9 +15,8 @@ jasondesante has also made an introductions thread in addition to our main threa
 * Takeon (also known as Wavingpeople)
 * TimBales (also known as BidiotBales and Bales)
 * Meepasaurus (also known as Meeps)
-* MatGingerich
+* MattGingerich (also known as majugi)
 * jasondesante (also known as jason_d)
-* majugi
 * keozeo
 
 If you're not on here, feel free to add yourself!
