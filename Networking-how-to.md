@@ -1,4 +1,4 @@
-## If possible try not to adjust any other parts of the networking scripts ##
+# If possible try not to adjust any other parts of the networking scripts #
 
 # How it works: #
 
