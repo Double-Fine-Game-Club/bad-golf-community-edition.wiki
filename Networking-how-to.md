@@ -1,6 +1,6 @@
-If possible try not to adjust any networking scripts for the moment.
+## If possible try not to adjust any other parts of the networking scripts ##
 
-How it works:
+# How it works: #
 
 There is a gameObject in the level with a single script on it called "networkManager". This script starts everything off. When it loads you can either pick to host or join a game. When you pick, it will load up "networkManagerServer" or "networkManagerClient" and stop itself. Both of these then load any scripts which need networking information (for example which buggy is yours).
 
@@ -9,7 +9,7 @@ In "networkManager" you can set certain objects (for example a camera) as variab
 In "networkManagerServer" and "networkManagerClient" there's a section where you can add custom scripts to be loaded with the variables you set in "networkManager". Both of these scripts are attached to the gameObject "networkManager" is running on, but will have a reference to the players cart and their NetworkViewID by use of the variables 'myCart' and 'myViewID'.
 
 
-Basic example - camera following script:
+# Basic example - camera following script: #
 
 In "networkManager" you need to create a reference to a camera that will be used by the script that follows your buggy. You would add this line of code to the top:
 `public GameObject myCamera;`
