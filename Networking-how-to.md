@@ -12,22 +12,42 @@ In "networkManagerServer" and "networkManagerClient" there's a section where you
 # Basic example - camera following script: #
 
 In "networkManager" you need to create a reference to a camera that will be used by the script that follows your buggy. You would add this line of code to the top:
+
 `public GameObject myCamera;`
+
 Then find these lines
-'// add the server script to us
+
+`
+// add the server script to us
+
 networkManagerServer nms = gameObject.AddComponent("networkManagerServer") as networkManagerServer;
-// set anything that needs to be set'
+
+// set anything that needs to be set
+`
+
 and add underneath them
-'nms.myCamera = myCamera'
+
+`nms.myCamera = myCamera`
+
 This will transfer the camera reference to the server script. You also need to do the same thing for when the client script loads.
 Now in "networkManagerClient" you need to create a reference to the camera, so add the same line of code to the top of this script:
+
 `public GameObject myCamera;`
+
 Now find the line
-'// CLIENT SIDE SCRIPTS GO HERE'
+
+`// CLIENT SIDE SCRIPTS GO HERE`
+
 and add a reference to the script by using the following lines of code:
-'myScriptName someScript = gameObject.AddComponent("myScriptName") as myScriptName;'
+
+`myScriptName someScript = gameObject.AddComponent("myScriptName") as myScriptName;`
+
 and set the camera on it with
-'someScript.myCamera = myCamera;'
+
+`someScript.myCamera = myCamera;`
+
 You will also want to pass on the reference to the players buggy, and to do that you use
-'someScript.myCart = myCart;'
+
+`someScript.myCart = myCart;`
+
 This will now load up "myScriptName" when you choose to join a game (ie play as a client) and will give the script a reference to both the camera you attached to "networkManager" in the inspector menu, and the players cart. The way to do it for the "networkManagerClient" script is almost identical, but make sure you do it for both if you want the host to have a moving camera!
