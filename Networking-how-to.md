@@ -17,13 +17,10 @@ In "networkManager" you need to create a reference to a camera that will be used
 
 Then find these lines
 
-`
-// add the server script to us
 
-networkManagerServer nms = gameObject.AddComponent("networkManagerServer") as networkManagerServer;
-
-// set anything that needs to be set
-`
+`// add the server script to us`
+`networkManagerServer nms = gameObject.AddComponent("networkManagerServer") as networkManagerServer;`
+`// set anything that needs to be set`
 
 and add underneath them
 
