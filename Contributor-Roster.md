@@ -8,7 +8,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 # People!
 * Cheeseness (also known as ValiantCheese)
 * aaronscientiae
-* bobsayshilol
+* bobsayshilol (also known as bobsayshilol)
 * ErikBehar (also known as invadererik)
 * Lassi Vapaakallio (also known as Lasd, also known as Vaakapallo)
 * Goldenheaven
