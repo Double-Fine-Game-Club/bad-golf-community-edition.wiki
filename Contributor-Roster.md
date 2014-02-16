@@ -19,5 +19,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * jasondesante (also known as jason_d)
 * keozeo
 * ChrAfonso (also known as XeXano)
+* Slimline
 
 If you're not on here, feel free to add yourself!
