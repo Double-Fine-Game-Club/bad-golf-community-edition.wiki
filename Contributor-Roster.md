@@ -10,7 +10,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 * aaronscientiae
 * bobsayshilol
 * ErikBehar (also known as invadererik)
-* Lassi Vapaakillio (also known as Lasd)
+* Lassi Vapaakallio (also known as Lasd, also known as Vaakapallo)
 * Goldenheaven
 * Takeon (also known as Wavingpeople)
 * TimBales (also known as BidiotBales and Bales)
