@@ -20,7 +20,9 @@ and then in the inspector in Unity you can point it to the camera you want to.
 In your script you will probably have that same line at the top already. To set the reference you need to add this to the 'Start' function:
 
 `// get variables we need`
+
 `networkVariables nvs = GetComponent("networkVariables") as networkVariables;`
+
 `camera = nvs.myCamera;`
 
 This finds the script that has the variables on and sets our variable `camera` to the one we specified in `networkVariables`. You can add as many variables as you want to `networkVariables`, but make sure that it doesn't interfere with someone else's script.
