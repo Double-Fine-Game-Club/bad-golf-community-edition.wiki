@@ -1,50 +1,36 @@
-# If possible try not to adjust any other parts of the networking scripts #
+# If possible try not to adjust any parts of the main 3 networking scripts #
 
 # How it works: #
 
-There is a gameObject in the level with a single script on it called "networkManager". This script starts everything off. When it loads you can either pick to host or join a game. When you pick, it will load up "networkManagerServer" or "networkManagerClient" and stop itself. Both of these then load any scripts which need networking information (for example which buggy is yours).
+There is a gameObject in the level with 2 scripts on it: one called "networkManager" and another called "networkVariables". "networkManager" starts everything off. When it loads you can either pick to host or join a game. When you pick, it will load up "networkManagerServer" or "networkManagerClient" and stop itself. Both of these then load any scripts which need networking information (for example which buggy is yours).
 
-In "networkManager" you can set certain objects (for example a camera) as variables that can then be passed on to "networkManagerServer" or "networkManagerClient". You should only add variables to "networkManager" and not functions (so any gameObjects, the current build version, etc...).
+In "networkVariables" you can set certain objects (for example a camera) as variables that can then be passed on to and other networked scripts that need them. You should only add variables to "networkVariables" and not functions (so any gameObjects, the current build version, etc...).
 
-In "networkManagerServer" and "networkManagerClient" there's a section where you can add custom scripts to be loaded with the variables you set in "networkManager". Both of these scripts are attached to the gameObject "networkManager" is running on, but will have a reference to the players cart and their NetworkViewID by use of the variables 'myCart' and 'myViewID'.
+In both "networkManagerServer" and "networkManagerClient" there's a section where you can add custom scripts to be loaded. Both of these scripts are attached to the same gameObject "networkManager" and "networkVariables" are running on and will load the scripts onto this gameObject aswell.
 
 
 # Basic example - camera following script: #
 
-In "networkManager" you need to create a reference to a camera that will be used by the script that follows your buggy. You would add this line of code to the top:
+In "networkVariables" you need to create a reference to a camera that will be used by the script that follows your buggy. To do this you add this line of code to the top:
 
 `public GameObject myCamera;`
 
-Then find these lines
+and then in the inspector in Unity you can point it to the camera you want to.
 
+In your script you will probably have that same line at the top already. To set the reference you need to add this to the 'Start' function:
+`
+// get variables we need
+networkVariables nvs = GetComponent("networkVariables") as networkVariables;
+camera = nvs.myCamera;
+`
+This finds the script that has the variables on and sets our variable `camera` to the one we specified in "networkVariables". You can add as many variables as you want to "networkVariables", but make sure that it doesn't interfere with someone else's script.
 
-`// add the server script to us`
-`networkManagerServer nms = gameObject.AddComponent("networkManagerServer") as networkManagerServer;`
-`// set anything that needs to be set`
-
-and add underneath them
-
-`nms.myCamera = myCamera`
-
-This will transfer the camera reference to the server script. You also need to do the same thing for when the client script loads.
-Now in "networkManagerClient" you need to create a reference to the camera, so add the same line of code to the top of this script:
-
-`public GameObject myCamera;`
-
-Now find the line
+Now in "networkManagerClient" you need to add the script so that it gets loaded. Do this by finding the line:
 
 `// CLIENT SIDE SCRIPTS GO HERE`
 
-and add a reference to the script by using the following lines of code:
+and adding
 
-`myScriptName someScript = gameObject.AddComponent("myScriptName") as myScriptName;`
+`gameObject.AddComponent("myScriptName");`
 
-and set the camera on it with
-
-`someScript.myCamera = myCamera;`
-
-You will also want to pass on the reference to the players buggy, and to do that you use
-
-`someScript.myCart = myCart;`
-
-This will now load up "myScriptName" when you choose to join a game (ie play as a client) and will give the script a reference to both the camera you attached to "networkManager" in the inspector menu, and the players cart. The way to do it for the "networkManagerClient" script is almost identical, but make sure you do it for both if you want the host to have a moving camera!
+This will now load up "myScriptName" when you choose to join a game (ie play as a client). The way to do it for the "networkManagerServer" script is almost identical, but make sure you do it for both if you want the host to have a moving camera!
