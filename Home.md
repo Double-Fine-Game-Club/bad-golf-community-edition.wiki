@@ -8,7 +8,7 @@ Game Design
 Project Details
 * [Contributor Roster](contributor-roster)
 * [Contribution Guidelines](contribution-guidelines)
-* [Press - Logos and other assets](Press)
+* [Press Materials - Logos and other assets](Press-materials)
 
 Development Notes
 * [Networking how to](Networking-how-to)
