@@ -7,7 +7,7 @@ As of Wed, 19th Feb
 * Assets/fonts/ - fonts folder. If it's a single font just throw it in here
 * Assets/scripts/ - most scripts go in here
 * Assets/scripts/network/ - networked scripts
-* Assets/art/ - all non-programming things in here
+* Assets/art/ - all art goes here
 * Assets/art/carts/ - all things needed to build a cart go in here. 1 folder per cart
 * Assets/art/characters/ - all things needed to build characters go in here. 1 folder per character
 * Assets/art/courses/ - all things needed to make the courses go in here
