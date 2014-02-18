@@ -6,4 +6,4 @@ Welcome to the bad-golf-community-edition wiki!
 * [Contributor Roster](contributor-roster)
 * [Contribution Guidelines](contribution-guidelines)
 * [Networking how to](Networking-how-to)
-* [Press][Press]
+* [Press](Press)
