@@ -11,6 +11,7 @@ As of Wed, 19th Feb
 * Assets/art/carts/ - all things needed to build a cart go in here. 1 folder per cart
 * Assets/art/characters/ - all things needed to build characters go in here. 1 folder per character
 * Assets/art/courses/ - all things needed to make the courses go in here
+* Assets/art/environment/ - All environmental models like trees and rocks go in here
 * Assets/art/terrain/ - all things needed to make a terrain go in here
 * Assets/art/materials/ - these need to be moved to whatever they go with...
 * Assets/art/ui/ - all UI stuff goes in here
