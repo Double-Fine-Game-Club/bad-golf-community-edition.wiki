@@ -1,5 +1,5 @@
 # About Bad Golf: Community Edition
-**Bad Golf: Community Edition** is a community developed realisation of Patrick Hacket's "Bad Golf" pitches from Double Fine's 2012 and 2014 Amnesia Fortnight events, aiming to capture and celebrate the reckless shenanigans that less professional golfers can get up to when they're left alone with a golf cart.
+**Bad Golf: Community Edition** is a community developed realisation of Patrick Hackett's "Bad Golf" pitches from Double Fine's 2012 and 2014 Amnesia Fortnight events, aiming to capture and celebrate the reckless shenanigans that less professional golfers can get up to when they're left alone with a golf cart.
 
 
 From Patrick's [original Bad Golf pitch](https://www.youtube.com/watch?v=6sSYQOJgExU):
