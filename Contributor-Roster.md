@@ -21,5 +21,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 * ChrAfonso (also known as XeXano)
 * Slimline
 * lightsoda (I use this name on github, irc, forums, ...)
+
 *CanineReason
+
 If you're not on here, feel free to add yourself!
