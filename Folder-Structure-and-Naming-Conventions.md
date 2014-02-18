@@ -17,11 +17,8 @@ As of Wed, 19th Feb
 * Assets/resources/ - prefabs only in here
 * ProjectSettings/ - settings
 
-## Asset Naming Conventions
+## General Naming Conventions
 
-We need some guidelines for asset names which indicates the type of asset it is and allows for common name elements to define grouping (a sound set, for example, or a texture that belongs to a particular model).
-- Solved by sticking everything in folders?
+### How to name your file:
 
-## Class & Script Naming Conventions
-
-We also need some guidelines for naming classes and scripts to help keep things congruent and avoid naming conflicts.
+If your file is called "test" and your name is "name" then you should name your file "test_name". This applies to all files you make.
