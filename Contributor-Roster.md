@@ -22,5 +22,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * Slimline
 * lightsoda (I use this name on github, irc, forums, ...)
 * CanineReason
+* JenniBee (also known on forums as Jenni and Jennifer)
 
 If you're not on here, feel free to add yourself!
