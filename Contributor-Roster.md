@@ -25,5 +25,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * CanineReason
 * JenniBee (also known on forums as Jenni and Jennifer)
 * MartialWheat (also known as cachemonet)
+* bc5389 (also known as Brian or BC)
 
 If you're not on here, feel free to add yourself!
