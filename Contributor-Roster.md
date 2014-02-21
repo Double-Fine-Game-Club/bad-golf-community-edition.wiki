@@ -12,6 +12,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 * ErikBehar (also known as invadererik)
 * Lassi Vapaakallio (also known as Lasd, also known as Vaakapallo)
 * Goldenheaven
+* gsm (thegsm in github)
 * Takeon (also known as Wavingpeople)
 * TimBales (also known as BidiotBales and Bales)
 * Meepasaurus (also known as Meeps)
