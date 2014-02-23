@@ -20,11 +20,19 @@ jasondesante has also made an introductions thread in addition to our main threa
 * jasondesante (also known as jason_d)
 * keozeo
 * ChrAfonso (also known as XeXano)
-* Slimline
+* Slimline (also known as Slimliner)
 * lightsoda (I use this name on github, irc, forums, ...)
 * CanineReason
 * JenniBee (also known on forums as Jenni and Jennifer)
 * MartialWheat (also known as cachemonet)
 * bc5389 (also known as Brian or BC)
+* osse101 (also known as Osse)
+* nulian
+* HuitreMagique
+* Lokno
+* Fatmandu
+* RestingCoder
+* studiocraze
+* GitMusic (also known as Rick)
 
 If you're not on here, feel free to add yourself!
