@@ -34,5 +34,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * RestingCoder
 * studiocraze
 * GitMusic (also known as Rick)
+* AgentTom
 
 If you're not on here, feel free to add yourself!
