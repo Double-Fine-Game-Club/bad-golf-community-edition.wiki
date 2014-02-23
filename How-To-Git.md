@@ -18,6 +18,8 @@ This needs writing! :D
 
 Due to accidental commits of large files which belonged in the asset sources repository, we've made things a bit awkward for everybody with downstream forks. Though the files were removed (even before they were pushed to the repository), they still exist in the git history, increasing its size unnecessarily. Through this process, we were able to nearly half the repository size.
 
+Unfortunately, this is going to break pull requests and require you to re-make any commits which haven't made it upstream (or use [git cherry-pick](http://git-scm.com/docs/git-cherry-pick) and create patches to manually apply if you're up to doing that). Anybody with knowledge of a simpler workflow for navigating this sort of thing is welcome to chime in!
+
 `git stash` (if you have any uncommitted changes)
 
 
