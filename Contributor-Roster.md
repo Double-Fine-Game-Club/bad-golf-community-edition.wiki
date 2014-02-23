@@ -35,5 +35,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * studiocraze
 * GitMusic (also known as Rick)
 * AgentTom
+* TheAppleseed
 
 If you're not on here, feel free to add yourself!
