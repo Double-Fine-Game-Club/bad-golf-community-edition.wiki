@@ -20,10 +20,15 @@ Due to accidental commits of large files which belonged in the asset sources rep
 
 `git stash` (if you have any uncommitted changes)
 
+
 `git fetch`
+
 `git rebase <branchname> --onto 82af6a751edcba4235e154bb38daef7ed97a28a4`
+
 `git pull upstream master`
+
 `git push`
+
 
 `git stash pop` (if you stashed uncommitted changes before)
 
