@@ -1,6 +1,9 @@
 # General Git Guide
 
 This needs writing! :D
+
+Start with a general workflow here, and use headings below to explain what's involved. Link to GitHub and git-scm resources (or anything else that's particularly helpful) to avoid getting too deep in here, but still try to give a high level understanding of what's going on.
+
 ## Issues!
 
 ## Forking and Cloning
