@@ -1,16 +1,34 @@
 # General Git Guide
+From the wiki: Git is a distributed revision control and source code management system with an emphasis on speed.  
 
-This needs writing! :D
+A git repository contains every change that has ever been committed to the repo.  However, only the most recent version of each file is available to the git user to use and edit.  To use git, you must download it first from [git-scm.com](http://git-scm.com/downloads).  Git is a command line tool but there exist a number of user friendly applications like the [GitHub app](http://windows.github.com/) and [Git Tortoise](https://code.google.com/p/tortoisegit/) that can make using Git easier.  More instructions for setting up git can be found [here.](https://help.github.com/articles/set-up-git)
 
-Start with a general workflow here, and use headings below to explain what's involved. Link to GitHub and git-scm resources (or anything else that's particularly helpful) to avoid getting too deep in here, but still try to give a high level understanding of what's going on.
+Workflow:
+
+1. Fork
+
+2. Clone
+
+3. Edit & Commit (repeat as needed)
+
+4. Pull & Resolve Conflicts (perform regularly)
+
+5. Push
+
+6. Pull Request
+
 
 ## Issues!
+Issues are created whenever a change is requested for the project.  This includes all of implementing a feature, fixing a bug, creating a model, and writing documents for this Wiki.  An issue consists of a subject for the issue and a description where full details can be provided about what the issue wants resolved as well as attachments.  Issues also provide a place for contributers to discuss a best solution to the issue.  Each issue is automatically given an issue number by GitHub e.g. `#24`.
 
 ## Forking and Cloning
+A GitHub repository can be cloned or forked to make a complete copy of the repository.  To fork: GitHub has a fork button in the top-right corner that will fork the repository for you and store the copy under your personal GitHub repositories.  To clone: GitHub has a git url pointing to the repository you are visiting on the middle-right part of the webpage (main repo page).  This projects url is `https://github.com/Double-Fine-Game-Club/bad-golf-community-edition.git`.  Use `git clone <url>` to create a local copy of the repository on your computer.
 
 ## Committing Changes
+To create a commit, each of your modified files must be added or 'staged' using `git add <file>` or `git add -A`.  Each commit must also have a message describing what changes have been made to the files.  To add the commit and the commit message use `git commit -m "Added Commiting Changes section to Wiki"`.  Commits should be made frequently so as to save each small change you make.  Commits are saved forever and but can also be fully undone.
 
 ## Pulling, Fetch/Merging and Pushing
+From here the user is free to edit the local files and have no effect on the Repo.  In order for the changes made locally to have an effect, you must push your commits to your online Repo.  If your Repo is a fork of someone elses repository, you can then create a pull request for the Repo you forked from to review and accept.  
 
 ## Pull Requests
 
