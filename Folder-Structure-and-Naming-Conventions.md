@@ -24,4 +24,4 @@ As of Wed, 19th Feb
 
 If your file is called "test" and your name is "name" then you should name your file "test_name". This applies to all files you make.
 
-Files should be named to indicate their purpose and use "lower camel case" for the non-name portion of files names: eg `musicTitle01_jasondesante.wav`
+Files should be named to indicate their purpose with the most generic aspects first (so that when lexically sorted, similarly purposed items will appear together) and use "lower camel case" for the non-name portion of files names: eg `musicTitle01_jasondesante.wav`
