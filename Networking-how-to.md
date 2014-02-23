@@ -8,6 +8,8 @@ In `networkVariables` you can set certain objects (for example a camera) as vari
 
 In both `networkManagerServer` and `networkManagerClient` there's a section where you can add custom scripts to be loaded. Both of these scripts are attached to the same gameObject `networkManager` and `networkVariables` are running on and will load the scripts onto this gameObject aswell.
 
+Network connections are managed from a [Unity Master Server](http://unity3d.com/master-server/) instance, with the Master Server IP defined in networkManager.Start() in networkManager.cs (currently pointing at a server hosted by bobsayshilol).
+
 
 # Basic example - camera following script: #
 
