@@ -2,7 +2,7 @@ Git is a distributed source control system. If you haven't used Git before, plea
 If you do have past experience with git, it's still a good idea to check out our best practices. These are pretty standard stuff, but make sure you are aligned with it.
 
 # Getting started
-There are much better guides on how to work with Git than this one. Probably one of the best ones to get started with is [this](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide) from Stack Overflow.
+There are much better guides on how to work with Git than this one. Probably one of the best ones to get started with is [this guide in Stack Overflow](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide).
 
 quick tip, don't feel overwhelmed. It takes a bit of practice to get the hang of it. A lot of the examples are command line interface, but most commands are fairly simple. You may find some useful GUI frontends, but it's better if you know your basic command lines. Regardless to the way you run Git, you must learn the basic concepts and best practices.
 When you feel lost or insecure, just ask!
