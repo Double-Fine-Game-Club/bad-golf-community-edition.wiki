@@ -32,4 +32,4 @@ Due to accidental commits of large files which belonged in the asset sources rep
 
 `git stash pop` (if you stashed uncommitted changes before)
 
-From there, continue working as normal! Grumbliness about this situation can be thrown in @Cheeseness' direction <3
+From there, continue working as normal! Grumbliness about this situation can be thrown in Cheeseness' direction <3
