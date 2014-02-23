@@ -28,3 +28,6 @@ Other ideas...
 # Golf Cart Melee
 * People have suggested "golf polo" where a ball can be hit from within a cart
 * People have suggested that players should be able to hit opponents/opponent carts with a golf club whilst driving
+
+#Upgrade System
+*Perhaps you could visit a back alley madman who can upgrade the cart and/or supply you with new ones? I kinda wanna do a RocketCart.
