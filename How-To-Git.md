@@ -11,6 +11,7 @@ This needs writing! :D
 
 ## Pull Requests
 
+## Branching
 
 # Bad Golf Community Edition Specific Notes
 
