@@ -22,6 +22,8 @@ Initial direction for the project has been taken from [design notes](design-note
 
 # Logos And Artwork
 ### Concept Art & Development Shots
+![](https://f.cloud.github.com/assets/1632674/2230115/7d750e1a-9afb-11e3-9973-f1f5f8d1eba7.jpg)
+![](https://f.cloud.github.com/assets/3855149/2240119/55de29c8-9c76-11e3-9e64-ec849b8eeccc.jpg)
 ![](https://f.cloud.github.com/assets/1632674/2181520/b5193e2c-9754-11e3-90d3-ed27f52f1659.jpg)
 ![](https://f.cloud.github.com/assets/1632674/2181151/52e0abaa-9745-11e3-9726-9d2650695e53.jpg)
 ![](https://f.cloud.github.com/assets/81723/2155206/90fc2f24-9441-11e3-8add-c6447c27ffe0.jpg)
