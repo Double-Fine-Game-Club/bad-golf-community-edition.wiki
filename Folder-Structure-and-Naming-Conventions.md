@@ -23,3 +23,5 @@ As of Wed, 19th Feb
 ### How to name your file:
 
 If your file is called "test" and your name is "name" then you should name your file "test_name". This applies to all files you make.
+
+Files should be named to indicate their purpose and use "lower camel case" for the non-name portion of files names: eg `musicTitle01_jasondesante.wav`
