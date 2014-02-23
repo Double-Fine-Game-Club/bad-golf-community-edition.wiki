@@ -23,7 +23,7 @@ Due to accidental commits of large files which belonged in the asset sources rep
 
 `git fetch`
 
-`git rebase <branchname> --onto 82af6a751edcba4235e154bb38daef7ed97a28a4`
+`git rebase <branchname> --onto 82af6a751edcba4235e154bb38daef7ed97a28a4` (If working from a local branch replace <branchname> with the branch's name, otherwise remove it)
 
 `git pull upstream master`
 
