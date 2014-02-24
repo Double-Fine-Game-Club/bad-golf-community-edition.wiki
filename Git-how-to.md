@@ -1,13 +1,39 @@
-Git is a distributed source control system. If you haven't used Git before, please take the time to learn how to use it. This page is not a full tutorial, but it will point you to the right direction.
-If you do have past experience with git, it's still a good idea to check out our best practices. These are pretty standard stuff, but make sure you are aligned with it.
+Git is a distributed source control system, which keeps track of all changes made to files within a "repository", and provides tools for navigating these histories and merging with changes from others.
+
+If you haven't used Git before, please take the time to learn how to use it. This page is not a full tutorial, but it will point you to the right direction.
+If you do have past experience with git, it's still a good idea to check out our best practices. These are pretty standard stuff, but try make sure you are aligned with it.
+
+Contents:
+
+* Getting Started
+ * Forking
+ * Cloning
+ * Setting up Remotes
+ * Committing
+* Branches
+ * Creating a New Branch
+ * Multiple Branches
+ * Merging Branches To Master
+ * Merging Master to Branches
+* Working With Remotes
+ * Push
+ * Keeping Your Repository Up To Date
+ * Pull Requests
+* Mistakes and Pitfalls
+ * Adding Unwanted Files
+* Bad Golf: Community Edition Specific Notes
+ * 23rd of February history changes
+ * Open Issues
+
 
 # Getting started
 There are much better guides on how to work with Git than this one. Probably one of the best ones to get started with is [this guide in Stack Overflow](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide).
 
-quick tip, don't feel overwhelmed. It takes a bit of practice to get the hang of it. A lot of the examples are command line interface, but most commands are fairly simple. You may find some useful GUI frontends, but it's better if you know your basic command lines. Regardless to the way you run Git, you must learn the basic concepts and best practices.
+**Quick tip: don't feel overwhelmed!*** It takes a bit of practice to get the hang of it. A lot of the examples are command line interface, but most commands are fairly simple. You may find some useful GUI frontends (such as [Git Tortoise](https://code.google.com/p/tortoisegit/) or the GitHub app for [Windows](http://windows.github.com/) and [Mac](http://mac.github.com/)), but it's better if you know your basic command lines. Regardless to the way you run Git, you must learn the basic concepts and best practices.
 When you feel lost or insecure, just ask!
 
 See this [github help page](https://help.github.com/articles/fork-a-repo) for some details of what's being discussed in this part.
+
 
 ## Forking
 Since you want to contribute to this project, you don't create your own repository. Instead you should fork the current repository. Forking a repository means you have your own copy. Unlike your file system in which you copy a file and it's completely separate, forking means you can still get updates from the main repository and still contribute changes you make in your forked repository back to the main repository.
@@ -24,14 +50,14 @@ $ git clone https://github.com/<username>/bad-golf-community-edition.git
 Where <username> is your github user name.
 This command will create a subdirectory called bad-golf-community-edition and copy all the files in the repository.
 
-## Set up remotes
+## Seting up Remotes
 So now you have 2 of your cloned repositories. The first is the github fork and the second is your local clone. When you cloned the repository git automatically added a remote called 'origin'. Whenever you commit your changes to git it saves them only locally. If you would like to update your changes to your forked repository you will have to push your changes (more on that later). Before we do that, we should add a second remote repository, which is the main repository. This is normally called upstream (you should use the same naming convention so you can easily follow other instructions later)
 ```Tcsh
 $ cd bad-golf-community-edition
 $ git remote add upstream https://github.com/Double-Fine-Game-Club/bad-golf-community-edition.git
 ```
 
-## commit
+## Committing
 To save your changes to your current repository (remember, you are working on a **local** repository) it's not enough to just make the file changes, you must commit your changes.
 To see the pending changes just type
 ```Tcsh
@@ -101,7 +127,7 @@ $ git push origin master
 
 You cannot push directly to the 'upstream' remote we created. That requires a pull request which we'll explain in a moment.
 
-## keeping your repository up to date
+## Keeping Your Repository Up To Date
 Obviously you are not alone. Other continue to work on the game while you make your own changes. The simplest way to be up to date is to use the pull command
 ```Tcsh
 $ git pull upstream
@@ -153,5 +179,7 @@ The following assumes you have an "remote" called `upstream` as described at the
 
 From there, continue working as normal! Grumbliness about this situation can be thrown in Cheeseness' direction <3
 
-# Open issues
+## Open issues
+Issues are created, or can be created, whenever a change is requested for the project.  This includes all of implementing a feature, fixing a bug, creating a model, and writing documents for this Wiki.  An issue consists of a subject for the issue and a description where full details can be provided about what the issue wants resolved as well as attachments.  Issues also provide a place for contributors to discuss possible solutions for the requested changes.  Each issue is automatically given an issue number by GitHub e.g. `#24`.
+
 Should we require squash merge to have a single commit before merge? (probably requires creating a branch just for merge, a bit more complex but cleaner)
