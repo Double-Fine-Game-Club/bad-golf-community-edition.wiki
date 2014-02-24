@@ -4,6 +4,9 @@ It's important to consider these features as undecided upon, but open for consid
 
 Feel fee to add stuff!
 
+# General design ideas
+* Cart deformation modeling. If we are tracking the current health of the cart, we could switch out the cart model to a deformed one based on the current health of the cart.
+
 # On Foot Gameplay
 * Patrick's design notes say that he intended that there would be no on foot gameplay, but several people have expressed interest in this
 * klink has suggested removing the traditional golf swing interface in favour of a more action oriented approach where your angle of approach when running at the ball determines aim, and the distance run to the ball and timing of an action button determine velocity
