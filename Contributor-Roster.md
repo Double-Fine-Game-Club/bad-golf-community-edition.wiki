@@ -23,7 +23,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 * Slimline (also known as Slimliner)
 * lightsoda (I use this name on github, irc, forums, ...)
 * CanineReason
-* Jennifer McMurray (also known as JenniBee, Jenni and Jennifer)
+* Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
 * MartialWheat (also known as cachemonet)
 * bc5389 (also known as Brian or BC)
 * osse101 (also known as Osse)
