@@ -14,4 +14,5 @@ Development Notes
 * [Networking how to](Networking-how-to)
 * [Build Guide](build-guide)
 * [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
-* [Git how to](how-to-git)
+* [How to Git](how-to-git)
+* [Third party guidelines](third-party-guidelies)
