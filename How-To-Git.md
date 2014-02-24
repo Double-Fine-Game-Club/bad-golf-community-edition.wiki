@@ -113,7 +113,7 @@ $ git branch my_cart_model
 $ git checkout my_cart_model
 ```
 
-Using a single command or two commands is equivalent so use whatever you find easier and less prone to errors.
+Using the above single command or two commands is equivalent so use whatever you find easier and less error-prone.
 
 ## Multiple branches
 You can have as many branches as you'd like. Suppose you are still in the middle of creating your cart and would like to add a new tree type. This has nothing to do with the cart, so we should branch off from the master again.
