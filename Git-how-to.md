@@ -64,6 +64,19 @@ To see the pending changes just type
 $ git status
 ```
 
+Each file shown has had changes made to it and must be 'staged' for commit with the command 
+
+`git add <filename>` 
+
+To stage all changed files, it is faster to just use 
+
+`git add -A`
+ 
+but this runs the risk of adding unwanted files.  To revert a changed file use
+ 
+`git checkout <filename>` 
+
+which will give you a fresh copy of the unmodified file.
 To save your changes you should use the commit command. It's very important to add a meaningful message on what you have done. This is good practice so others understand your commits. So for example:
 
 ```Tcsh
@@ -128,10 +141,11 @@ $ git push origin master
 You cannot push directly to the 'upstream' remote we created. That requires a pull request which we'll explain in a moment.
 
 ## Keeping Your Repository Up To Date
-Obviously you are not alone. Other continue to work on the game while you make your own changes. The simplest way to be up to date is to use the pull command
+Obviously you are not alone. Other continue to work on the game while you make your own changes. The simplest way to be up to date is to use the pull command (reminder: upstream is this repository)
 ```Tcsh
 $ git pull upstream
 ```
+
 This will take the changes, and merge them to your own branch. Notice that the merge is done to your current branch, so if you'd like to pull into master only and not your branch, ensure you checkout master first.
 
 It's probably best you first pull changes from upstream to your own repository master before merging changes from a branch. This way you can address conflicts while doing the merge, and if they are difficult to solve you can go back and still have an up to date master branch.
@@ -143,6 +157,11 @@ Github allows an easy interface to do that.
 It's best practice to create pull requests for your branches. If you properly followed the recommendations here you should have a branch per specific topic. This will allow you to make multiple contributions without having to worry when the pull request has been approved (it's not uncommon for pull requests to be handled only after a few days). This means you can continue working uninterrupted on any other task.
 
 Before making the pull request you should make sure you pulled the latest from upstream and merged those changes into your branch. This will ensure you have resolved all possible merge conflicts and it will mean much quicker and easier response to your pull request.
+
+## Open issues
+Issues are created, or can be created, whenever a change is requested for the project.  This includes all of implementing a feature, fixing a bug, creating a model, and writing documents for this Wiki.  An issue consists of a subject for the issue and a description where full details can be provided about what the issue wants resolved as well as attachments.  Issues also provide a place for contributors to discuss possible solutions for the requested changes.  Each issue is automatically given an issue number by GitHub e.g. `#24`.
+
+Should we require squash merge to have a single commit before merge? (probably requires creating a branch just for merge, a bit more complex but cleaner)
 
 # Mistakes and pitfalls
 ## Adding unwanted files
@@ -178,8 +197,3 @@ The following assumes you have an "remote" called `upstream` as described at the
 `git stash pop` (if you stashed uncommitted changes before)
 
 From there, continue working as normal! Grumbliness about this situation can be thrown in Cheeseness' direction <3
-
-## Open issues
-Issues are created, or can be created, whenever a change is requested for the project.  This includes all of implementing a feature, fixing a bug, creating a model, and writing documents for this Wiki.  An issue consists of a subject for the issue and a description where full details can be provided about what the issue wants resolved as well as attachments.  Issues also provide a place for contributors to discuss possible solutions for the requested changes.  Each issue is automatically given an issue number by GitHub e.g. `#24`.
-
-Should we require squash merge to have a single commit before merge? (probably requires creating a branch just for merge, a bit more complex but cleaner)
