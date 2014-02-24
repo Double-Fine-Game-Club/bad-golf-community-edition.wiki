@@ -15,4 +15,4 @@ Development Notes
 * [Build Guide](build-guide)
 * [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
 * [How to Git](how-to-git)
-* [Third party guidelines](third-party-guidelies)
+* [Third party guidelines](Third-party-guidelines)
