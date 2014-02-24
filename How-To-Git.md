@@ -3,27 +3,27 @@ Git is a distributed source control system, which keeps track of all changes mad
 If you haven't used Git before, please take the time to learn how to use it. This page is not a full tutorial, but it will point you to the right direction.
 If you do have past experience with git, it's still a good idea to check out our best practices. These are pretty standard stuff, but try make sure you are aligned with it.
 
-Contents:
+##### Table of Contents 
 
-* Getting Started
- * Forking
- * Cloning
- * Setting up Remotes
- * Committing your changes
-* Branches
- * Creating a New Branch
- * Multiple Branches
- * Merging Branches To Master
- * Merging Master to Branches
-* Working With Remotes
- * Push
- * Keeping Your Repository Up To Date
- * Pull Requests
-* Mistakes and Pitfalls
- * Adding Unwanted Files
-* Bad Golf: Community Edition Specific Notes
- * 23rd of February history changes
- * Open Issues
+* [Getting Started](#getting-started)
+ * [Forking](#forking)
+ * [Cloning](#cloning)
+ * [Setting up Remotes](#setting-up-remotes)
+ * [Committing your changes](#committing-your-changes)
+* [Branches](#branches)
+ * [Creating a New Branch](#creating-a-new-branch)
+ * [Multiple Branches](#multiple-branches)
+ * [Merging Branches To Master](#merging-branches-to-master)
+ * [Merging Master to Branches](#merging-master-to-branches)
+* [Working With Remotes](#working-with-remotes)
+ * [Push](#push)
+ * [Keeping Your Repository Up To Date](#keeping-your-repository-up-to-date)
+ * [Pull Requests](#pull-requests)
+* [Mistakes and Pitfalls](#mistakes-and-pitfalls)
+ * [Adding Unwanted Files](#adding-unwanted-files)
+* [Bad Golf: Community Edition Specific Notes](#bad-golf-community-edition-specific-notes)
+ * [23rd of February history changes](#23rd-of-february-history-changes)
+* [TBD](#tbd)
 
 
 # Getting started
@@ -134,7 +134,7 @@ $ git checkout master
 $ git merge my_cart_model
 ```
 
-## Merging master to branch
+## Merging master to branches
 You will most likely update your master branch from time to time to be up to date with the latest main repository changes (details next section). If you'd like your branch to also be up to date you can simply merge the master to your branch. The procedure is exactly the same, while you are in your branch do 
 ```Tcsh
 $ git merge master
