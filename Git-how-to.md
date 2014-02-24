@@ -50,7 +50,7 @@ $ git clone https://github.com/<username>/bad-golf-community-edition.git
 Where <username> is your github user name.
 This command will create a subdirectory called bad-golf-community-edition and copy all the files in the repository.
 
-## Seting up Remotes
+## Setting up Remotes
 So now you have 2 of your cloned repositories. The first is the github fork and the second is your local clone. When you cloned the repository git automatically added a remote called 'origin'. Whenever you commit your changes to git it saves them only locally. If you would like to update your changes to your forked repository you will have to push your changes (more on that later). Before we do that, we should add a second remote repository, which is the main repository. This is normally called upstream (you should use the same naming convention so you can easily follow other instructions later)
 ```Tcsh
 $ cd bad-golf-community-edition
