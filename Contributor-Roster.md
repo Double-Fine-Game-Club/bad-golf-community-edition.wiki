@@ -37,5 +37,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * AgentTom
 * TheAppleseed
 * DMann3D (DavidMann3D on DF forums)
+* elneilios
 
 If you're not on here, feel free to add yourself!
