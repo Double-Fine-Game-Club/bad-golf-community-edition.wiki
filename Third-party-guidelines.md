@@ -1,4 +1,4 @@
-We are making the game and most of us are not lawyers. Yet we need to ensure can be used freely and non-commercial. Using third party works (assets or code) is possible in some cases, depending on the license. Even if the source is free to use, sometimes there are restrictions (like attribution) that need to be followed. It is therefore important you provide all the information.
+We are making the game and most of us are not lawyers. Yet we need to ensure it can be used freely and non-commercial. Using third party works (assets or code) is possible in some cases, depending on the license. Even if the source is free to use, sometimes there are restrictions (like attribution) that need to be followed. It is therefore important you provide all the information.
 If you wish to use any third-party works you have to ensure the following
 
 1. Do not guess. If you're not sure it can be used, raise the issue beforehand. If you start using it without verifying it's ok then we may not be able to use your contribution.
