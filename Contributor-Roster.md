@@ -29,7 +29,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 * osse101 (also known as Osse)
 * nulian
 * HuitreMagique
-* Lokno
+* Jonathan Decker (also known as Lokno)
 * Fatmandu
 * RestingCoder
 * studiocraze
