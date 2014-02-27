@@ -34,3 +34,7 @@ Other ideas...
 
 #Upgrade System
 *Perhaps you could visit a back alley madman who can upgrade the cart and/or supply you with new ones? I kinda wanna do a RocketCart.
+
+#Long Grass Green
+*The green is not maintained properly and is no longer nicely kept grass, it is overgrown and high.
+*This would slow ball movement down and maybe make you harder to spot. Gameplay wise this would mean that, because the gameplay slows down a bit, the opponents will have a more fair chance at reaching the green once another player would reach it. Also visually this would impact the level and maybe make the green a more interesting place.
