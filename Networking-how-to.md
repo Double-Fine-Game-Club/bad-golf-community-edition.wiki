@@ -1,4 +1,4 @@
-## If possible try not to adjust any parts of the main 3 networking scripts ##
+## If possible try not to adjust any parts of the main 3 networking scripts (`networkManager`, `networkManagerServer`, `networkManagerClient` ##
 
 # How it works: #
 
