@@ -22,7 +22,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * ChrAfonso (also known as XeXano)
 * Slimline (also known as Slimliner)
 * lightsoda (I use this name on github, irc, forums, ...)
-* CanineReason
 * Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
 * MartialWheat (also known as cachemonet)
 * bc5389 (also known as Brian or BC)
