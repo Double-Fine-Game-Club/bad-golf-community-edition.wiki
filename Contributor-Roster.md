@@ -37,6 +37,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * TheAppleseed
 * DMann3D (DavidMann3D on DF forums)
 * elneilios
-* soon2bdead (george)
+* soon2bdead
 
 If you're not on here, feel free to add yourself!
