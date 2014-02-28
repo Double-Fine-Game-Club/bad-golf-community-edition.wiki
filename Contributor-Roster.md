@@ -31,7 +31,7 @@ jasondesante has also made an introductions thread in addition to our main threa
 * Jonathan Decker (also known as Lokno)
 * Fatmandu
 * RestingCoder
-* studiocraze
+* StudioKraze (also known as Zark Kohime on forums)
 * GitMusic (also known as Rick)
 * AgentTom
 * TheAppleseed
