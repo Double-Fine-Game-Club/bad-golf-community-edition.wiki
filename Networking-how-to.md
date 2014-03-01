@@ -114,7 +114,7 @@ All networked information is kept in the `networkVariables` script. To access th
 ### `serverVersion` ###
 * This is the internal server version
 * If you ever add/remove/edit RPC calls then you'll want to change this as it will break if people join who don't have those calls
-* Current version: sandvich
+* Current version: sandvich3
 
 ### `serverName` ###
 * This is the name of the server
