@@ -79,6 +79,7 @@ All information on a player is kept in a class called `PlayerInfo`. This contain
 * Current values are:
  * 0 - in buggy
  * 1 - at ball
+ * 2 - spectate
 
 ### `name` ###
 * This is the name of the player
@@ -131,6 +132,27 @@ All networked information is kept in the `networkVariables` script. To access th
 * This is a reference to the camera in a scene
 * This needs setting in the inspector view for each level
 
+### `lowestHeight` ###
+* This is the height at which players carts are reset back to their initial location
+* This needs setting in the inspector view for each level
+
+### `buggyModels` ###
+* This is the list of models that can be used as buggys as they appear in the resources folder
+
+### `buggyModelNames` ###
+* This is the list of models that can be used as buggys as they appear to the player (ie their nice name)
+
+### `ballModels` ###
+* This is the list of models that can be used as balls as they appear in the resources folder
+
+### `ballModelNames` ###
+* This is the list of models that can be used as balls as they appear to the player (ie their nice name)
+
+### `characterModels` ###
+* This is the list of models that can be used as characters as they appear in the resources folder
+
+### `characterModelNames` ###
+* This is the list of models that can be used as characters as they appear to the player (ie their nice name)
 
 
 
