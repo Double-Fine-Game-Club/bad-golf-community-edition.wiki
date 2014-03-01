@@ -44,7 +44,6 @@ All information on a player is kept in a class called `PlayerInfo`. This contain
 
 ### `cartModel` ###
 * This is the model of the cart
-* Currently it's hard-coded to be "buggy_m"
 
 ### `ballViewID` ###
 * This is the NetworkViewID of the transform of a players ball
@@ -58,7 +57,6 @@ All information on a player is kept in a class called `PlayerInfo`. This contain
 
 ### `ballModel` ###
 * This is the model of the ball
-* Currently it's hard-coded to be "golf_ball_m"
 
 ### `characterViewID` ###
 * This is the NetworkViewID of the transform of a players character
@@ -72,7 +70,6 @@ All information on a player is kept in a class called `PlayerInfo`. This contain
 
 ### `characterModel` ###
 * This is the model of the character
-* Currently it's hard-coded to be "lil_patrick"
 
 ### `currentMode` ###
 * This is the current mode of a player
@@ -83,7 +80,6 @@ All information on a player is kept in a class called `PlayerInfo`. This contain
 
 ### `name` ###
 * This is the name of the player
-* Isn't actually synced yet
 
 ### `playerIsBusy` ###
 * player is engaged in an uninteruptable action
