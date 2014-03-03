@@ -2,7 +2,6 @@ Hi and welcome to the wonderful world of local multiplayer. I'm your host invade
 
 Anyway, enough of that.
 
-## Setting up InControl:
 ### InControl
 InControl requires that the InputManager of unity have a specific list of inputs even a piece of code that checks that the InputManager is a specific size.
 
