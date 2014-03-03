@@ -18,7 +18,7 @@ In Main.unity there is a gameobject called localMatchLobbyScreen. This has 2 com
 
 LocalMultiplayerLobbyController is basically a ui handling script and LobbyControllerSupport queries Incontrol devices and sends messages to LocalMultiplayerLobbyController so it can handle events from the gamepads. 
 
-What mainly happens here is that we have 4 copies of everyting 4 cameras, or 1 prefab copied 4 times, and hooked up in order to player index ( ie, 4 players ( player1, player2, player3, player4) ) in that order. And we let any control attach to any player, including 1 keyboard. Hypothetically there could be more than 4 controllers, ie 6 controllers attached, and any of them could be attached to 4 players. 
+What mainly happens here is that we have 4 copies of everything 4 cameras, or 1 prefab copied 4 times, and hooked up in order to player index ( ie, 4 players ( player1, player2, player3, player4) ) in that order. And we let any control attach to any player, including 1 keyboard. Hypothetically there could be more than 4 controllers, ie 6 controllers attached, and any of them could be attached to 4 players. 
 
 Anyway at the end of this screen you should have a list of players to controller indexes, which is an index of the order in which InControl has placed devices into an array. 
 
@@ -31,7 +31,7 @@ We apply those colors to the player by changing the 4 different colors in the sh
 At the moment we allow any color to be applied to any player, in the future we want to not allow the same color to be used. 
 
 ### Local multiplayer scene
-The local multuplayer scene is usually denoted by "_local_multi", but really the only one that has latest is (level_full_local_multi).
+The local multuplayer scene is usually denoted by '_local_multi`, but really the only one that has latest is `level_full_local_multi`.
 
 We have a root component called : LocalMultiplayerController that has links to 3 gameobjects: single view, dual view, quad view.
 
