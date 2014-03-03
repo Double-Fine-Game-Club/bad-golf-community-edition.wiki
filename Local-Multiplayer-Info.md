@@ -31,7 +31,7 @@ We apply those colors to the player by changing the 4 different colors in the sh
 At the moment we allow any color to be applied to any player, in the future we want to not allow the same color to be used. 
 
 ### Local multiplayer scene
-The local multuplayer scene is usually denoted by '_local_multi`, but really the only one that has latest is `level_full_local_multi`.
+The local multuplayer scene is usually denoted by `_local_multi`, but really the only one that has latest is `level_full_local_multi`.
 
 We have a root component called : LocalMultiplayerController that has links to 3 gameobjects: single view, dual view, quad view.
 
