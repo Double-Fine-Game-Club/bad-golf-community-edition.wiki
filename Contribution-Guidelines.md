@@ -26,3 +26,5 @@ From these requirements (below), [CC BY-NC](https://creativecommons.org/licenses
 > Hey everyone, this sounds awesome!  Just to set some ground(s keeping) rules, let’s treat anything that results from this effort as creative commons so it can be distributed freely on a non-commercial basis.  We can’t brand it as a DF product either because it’s not an official project and Double Fine must reserve all other rights so that Patrick is free to pitch Bad Golf 3 next year - because we all know how much we’re looking forward to that!
 >
 >Ok, enough business talk - have fun! 
+
+We also make use of several assets and libraries sourced from outside our contributing community which use alternative licences which allow us to include them in the game and distribute them as a part of this source repository. Details of these can currently be found [here](../issues/151)
