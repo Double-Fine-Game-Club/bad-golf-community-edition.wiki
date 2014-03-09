@@ -37,7 +37,6 @@ jasondesante has also made an introductions thread in addition to our main threa
 * TheAppleseed
 * DMann3D (DavidMann3D on DF forums)
 * elneilios
-* soon2bdead (also known as george)
 * Josh_S (also known as RestingCoder)
 * OrbitalBliss
 * klamp
