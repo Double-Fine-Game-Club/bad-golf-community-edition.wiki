@@ -16,4 +16,5 @@ Development Notes
 * [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
 * [How to Git](how-to-git)
 * [Third party guidelines](Third-party-guidelines)
-* [Local Multiplayer Info](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Local-Multiplayer-Info)
+* [Local Multiplayer Info](Local-Multiplayer-Info)
+* [Map making](Map-Making)
